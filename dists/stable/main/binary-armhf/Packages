@@ -1,0 +1,242 @@
+Package: pomera-image-fixes
+Architecture: all
+Version: 2026.12.12
+Priority: optional
+Section: misc
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Depends: ibus-gtk3, im-config, linux-sysctl-defaults, usbmuxd, kbd, dconf-cli, python3
+Filename: pool/main/p/pomera-image-fixes/pomera-image-fixes_2026.12.12_all.deb
+Size: 8156
+MD5sum: a6b50792edd99b0d661721f2065b49fb
+SHA1: 55e76d86a6b6228da33053408345c7e55f3c9d92
+SHA256: 01bf79e71695c235b83ae52e89fa09fd5881e77606903efcbccaf0f475afa459
+SHA512: 3b6aad59294913a419487093c50f6e40a0bb2ab9c11f2e47095b6b892ccd20938dbc4409178edf1420472dd092d37c250cca19c7db4ece92f91d8ca578e27fe0
+Homepage: https://github.com/yasoteien/pomera-kernel
+Description: Fixes for the Pomera DM250 SD image (input, power, network)
+ Fixes found on the real device for the Pomera DM250 Debian 13 SD image
+ (v2026.11.23 and later):
+  - X: start ibus with the GTK module (Japanese input with Mozc), keep the
+    jp106 layout when switching to Mozc.
+  - Console: the Hankaku/Zenkaku key toggles Japanese input in fbterm
+    (same as Ctrl+Space).
+  - upower starts (the kernel has no user namespaces).
+  - ping works for normal users; iPhone USB tethering (usbmuxd).
+ Ctrl+Space is added to your own Mozc keymap once at your next login, only
+ if you still use the default (MS-IME) keymap.
+
+Package: pomera-kernel-6.18.67-wk20261207
+Architecture: armhf
+Version: 6.18.67-wk20261207
+Priority: optional
+Section: kernel
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 53676
+Depends: pomera-kernel-tools (>= 0.9), kmod
+Filename: pool/main/p/pomera-kernel-6.18.67-wk20261207/pomera-kernel-6.18.67-wk20261207_6.18.67-wk20261207_armhf.deb
+Size: 17611432
+MD5sum: a249167a9f1a855a530100a8d7afe871
+SHA1: 633de6923322d0791e40246e50be338321b687b4
+SHA256: aa78bce2a980a8168a3c1422fba9fc214a5542a2649f78951bdb75ece0f45237
+SHA512: 65df31d85383f537cf83a1f814f91c155b61d3717537f97c1be8319acf458fd9b859e60bf0dd14746eb4e024571340a7ba5bcda41965890a4718e337a64cf66c
+Homepage: https://github.com/yasoteien
+Description: Linux 6.18.67-wk20261207 for the King Jim Pomera DM250
+ Linux 6.18 longterm with the DM250 patches (PL330, RK3128 LVDS, TC3589x
+ keypad, USB charger detection, RK818 charger and fuel gauge, hibernation
+ fixes). Ships the modules, the kernel in Rockchip KRNL format and the
+ matching device tree in RSCE format. Nothing is written to the SD card at
+ install time: the kernel is tried once on the next boot and confirmed by
+ pomera-kernel-tools.
+ .
+ Unofficial test release with no warranty; use at your own risk and copy
+ the SD card first. It has nothing to do with King Jim or the distributor
+ of the Debian image for the DM250. To go back: pomera-kernel rollback.
+
+Package: pomera-kernel-7.3.8-wk20261211
+Architecture: armhf
+Version: 7.3.8-wk20261211
+Priority: optional
+Section: kernel
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 55488
+Depends: pomera-kernel-tools (>= 0.10), kmod
+Filename: pool/main/p/pomera-kernel-7.3.8-wk20261211/pomera-kernel-7.3.8-wk20261211_7.3.8-wk20261211_armhf.deb
+Size: 18080532
+MD5sum: 4f468ff4243469c10ab84800bf72ae32
+SHA1: 9d34e6dc879878858c806293fa69b96fc0873ba2
+SHA256: be7c4154800654ff2acb0619297795b9ecb8f55154f0b033de29eacc24cf5ae7
+SHA512: aa8b7b195aa44401f0a564d2f429100df053643eeab6dc69f2779b7ff70d4bd77321e905dcf8bff3a9152aeffe72bd8c10433f4f264544225975a65d25228406
+Homepage: https://github.com/yasoteien
+Description: Linux 7.3.8-wk20261211 for the King Jim Pomera DM250
+ Linux 7.3 with the DM250 patches (PL330, RK3128 LVDS, TC3589x
+ keypad, USB charger detection, RK818 charger and fuel gauge, hibernation
+ fixes). Ships the modules, the kernel in Rockchip KRNL format and the
+ matching device tree in RSCE format. Nothing is written to the SD card at
+ install time: the kernel is tried once on the next boot and confirmed by
+ pomera-kernel-tools.
+ .
+ Unofficial test release with no warranty; use at your own risk and copy
+ the SD card first. It has nothing to do with King Jim or the distributor
+ of the Debian image for the DM250. To go back: pomera-kernel rollback.
+
+Package: pomera-kernel-tools
+Architecture: all
+Version: 0.10
+Priority: optional
+Section: kernel
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 144
+Depends: kexec-tools, python3, systemd, kmod
+Filename: pool/main/p/pomera-kernel-tools/pomera-kernel-tools_0.10_all.deb
+Size: 19604
+MD5sum: 19d4fb9c7b598118f6accb2e15995eff
+SHA1: cf34fddf33a9ddcc82862cd1e24cab4407bb3aa4
+SHA256: 9840c6e0e7d7d2f81dfa170dbf41e94671f556fd8f6d6ac789d26e90a2d719f5
+SHA512: 87b654f202ebc4a598143dfce73fec6af08db61793b04da89ad61af89b407b87b0075bc6e1bfeddee08253053ea6b87e4f28ce07221ee065a07ab4cdf13ce8ea
+Homepage: https://github.com/yasoteien
+Description: Pomera DM250 kernel trial-boot tools
+ Boots a newly installed kernel once with kexec and a hardware watchdog.
+ If the trial boot reaches a healthy state, the kernel (KRNL), the device
+ tree (RSCE) and the U-Boot of that version are written to the SD card as a
+ set: KRNL and RSCE go to the unused one of two slots (A/B), a small table
+ tells U-Boot which slot to boot, so a power cut while writing leaves either
+ the previous or the new set. Otherwise the watchdog resets the board and the
+ previous set boots again.
+ Also unloads the Wi-Fi and Bluetooth modules around hibernation, and keeps
+ USB hubs from autosuspending (the DM250's USB controller misses the remote
+ wakeup of a suspended hub, so devices plugged in later were not detected).
+ .
+ Unofficial test release with no warranty; use at your own risk and copy
+ the SD card first. It has nothing to do with King Jim or the distributor
+ of the Debian image for the DM250. To go back: pomera-kernel rollback.
+
+Package: pomera-kernel-tools
+Architecture: all
+Version: 0.11
+Priority: optional
+Section: kernel
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 144
+Depends: kexec-tools, python3, systemd, kmod
+Filename: pool/main/p/pomera-kernel-tools/pomera-kernel-tools_0.11_all.deb
+Size: 19936
+MD5sum: 449d30bc755bef146e65565c1576f640
+SHA1: a75ad02779df2f98aece8638683d28184b79dc9e
+SHA256: dffaf222d35bfb372d483c19768b40b2176b9636e17e03e8eb3a0fc701d24557
+SHA512: 537eb77fad14bdbdbd437ceef66b45594825de28dba921c87a9f52aa9d9590327153a0150d8e14bb20744961e0fc442628f0825e724bbc8f02ca05350df740cc
+Homepage: https://github.com/yasoteien
+Description: Pomera DM250 kernel trial-boot tools
+ Boots a newly installed kernel once with kexec and a hardware watchdog.
+ If the trial boot reaches a healthy state, the kernel (KRNL), the device
+ tree (RSCE) and the U-Boot of that version are written to the SD card as a
+ set: KRNL and RSCE go to the unused one of two slots (A/B), a small table
+ tells U-Boot which slot to boot, so a power cut while writing leaves either
+ the previous or the new set. Otherwise the watchdog resets the board and the
+ previous set boots again.
+ Also unloads the Wi-Fi and Bluetooth modules around hibernation, and keeps
+ USB hubs from autosuspending (the DM250's USB controller misses the remote
+ wakeup of a suspended hub, so devices plugged in later were not detected).
+ .
+ Unofficial test release with no warranty; use at your own risk and copy
+ the SD card first. It has nothing to do with King Jim or the distributor
+ of the Debian image for the DM250. To go back: pomera-kernel rollback.
+
+Package: pomera-kernel-tools
+Architecture: all
+Version: 0.9
+Priority: optional
+Section: kernel
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 144
+Depends: kexec-tools, python3, systemd, kmod
+Filename: pool/main/p/pomera-kernel-tools/pomera-kernel-tools_0.9_all.deb
+Size: 19532
+MD5sum: abc40bcdba66884f634fc21d47287567
+SHA1: f1929d0f03818d8aed46e92a153752c9c2089a05
+SHA256: 7ef7f5b4caa96e890eef78bc23d74e1071c275137282ac053c8b3b088b7234f6
+SHA512: 564dd9a8594f87ed632498933d282f7aeaeb26504472e063ecc05d5d595bde427360bd5a49b8400cfba8941d3094369ec2bedc6406acd789acf6f3508a206620
+Homepage: https://github.com/yasoteien
+Description: Pomera DM250 kernel trial-boot tools
+ Boots a newly installed kernel once with kexec and a hardware watchdog.
+ If the trial boot reaches a healthy state, the kernel (KRNL), the device
+ tree (RSCE) and the U-Boot of that version are written to the SD card as a
+ set: KRNL and RSCE go to the unused one of two slots (A/B), a small table
+ tells U-Boot which slot to boot, so a power cut while writing leaves either
+ the previous or the new set. Otherwise the watchdog resets the board and the
+ previous set boots again.
+ Also unloads the Wi-Fi and Bluetooth modules around hibernation, and keeps
+ USB hubs from autosuspending (the DM250's USB controller misses the remote
+ wakeup of a suspended hub, so devices plugged in later were not detected).
+ .
+ Unofficial test release with no warranty; use at your own risk and copy
+ the SD card first. It has nothing to do with King Jim or the distributor
+ of the Debian image for the DM250. To go back: pomera-kernel rollback.
+
+Package: pomera-kernel
+Architecture: all
+Version: 2026.12.08
+Priority: optional
+Section: kernel
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 28
+Depends: pomera-kernel-6.18.67-wk20261207 (>= 6.18.67-wk20261207)
+Filename: pool/main/p/pomera-kernel/pomera-kernel_2026.12.08_all.deb
+Size: 2036
+MD5sum: 9f2b9384023c3c995c8a46ad0c0af905
+SHA1: 454285a72cabd9f6a1d403c6979f12e460ec8883
+SHA256: 55c09ed8b83250361dc859c8b608aaba3dec3baae8a14e902bb91b670dfdad70
+SHA512: 1ff299313624ac736fa10ad70f359e4915c648daa73d458f659e1643713a8b8de31d8a6db07fa02e53e5047da1bcd1a8bb6d9407f236d66b219d13ad532e5c58
+Homepage: https://github.com/yasoteien
+Description: Latest Linux kernel for the King Jim Pomera DM250 (metapackage)
+ Depends on the newest pomera-kernel-<version> package so that
+ "apt upgrade" brings in new kernels.
+ .
+ Unofficial test release with no warranty; use at your own risk and copy
+ the SD card first. It has nothing to do with King Jim or the distributor
+ of the Debian image for the DM250. To go back: pomera-kernel rollback.
+
+Package: pomera-kernel
+Architecture: all
+Version: 2026.12.12.1
+Priority: optional
+Section: kernel
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 28
+Depends: pomera-kernel-7.3.8-wk20261211 (>= 7.3.8-wk20261211)
+Filename: pool/main/p/pomera-kernel/pomera-kernel_2026.12.12.1_all.deb
+Size: 2020
+MD5sum: d2e6f95901194e37cce5da36c6c0f82b
+SHA1: bec5ed29ab7e81ffd19efaa0b169a7f7fdd176bc
+SHA256: 7b899e9bd0afa044ffc458e4ba575a2a97dd78e78942da4a6495da7aa5e9ff53
+SHA512: 48d6313694b3ad861730b3706ee5b1f566c13cd6ce19558680220a58fede147289a83fde72eb1891421c670169a02d034d363d143fa4665f722cd82d4d187d51
+Homepage: https://github.com/yasoteien
+Description: Latest Linux kernel for the King Jim Pomera DM250 (metapackage)
+ Depends on the newest pomera-kernel-<version> package so that
+ "apt upgrade" brings in new kernels.
+ .
+ Unofficial test release with no warranty; use at your own risk and copy
+ the SD card first. It has nothing to do with King Jim or the distributor
+ of the Debian image for the DM250. To go back: pomera-kernel rollback.
+
+Package: pomera-kernel
+Architecture: all
+Version: 2026.12.12
+Priority: optional
+Section: kernel
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 28
+Depends: pomera-kernel-7.3.8-wk20261211 (>= 7.3.8-wk20261211)
+Filename: pool/main/p/pomera-kernel/pomera-kernel_2026.12.12_all.deb
+Size: 2016
+MD5sum: 8f9e8093e0acb35ac3907fe54e894939
+SHA1: f706d1b0d7839442b31792d3820c32b09d8aaef0
+SHA256: 40a06de297decfed765356c13fe185ad1154765753dde11cbca6ddfd9f4c0f9d
+SHA512: 9fec19ee2d397c2119a3f740d292cbaa2d0045047572e27c0403830c5c78d93c1ca00eec46b96c0ba101501dfc34432d7524fd33632d611b1af2b2e62e7980a4
+Homepage: https://github.com/yasoteien
+Description: Latest Linux kernel for the King Jim Pomera DM250 (metapackage)
+ Depends on the newest pomera-kernel-<version> package so that
+ "apt upgrade" brings in new kernels.
+ .
+ Unofficial test release with no warranty; use at your own risk and copy
+ the SD card first. It has nothing to do with King Jim or the distributor
+ of the Debian image for the DM250. To go back: pomera-kernel rollback.
+

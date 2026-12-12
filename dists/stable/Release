@@ -1,0 +1,24 @@
+Architectures: armhf
+Codename: stable
+Components: main
+Date: Sat, 12 Dec 2026 11:44:59 +0000
+Description: Linux kernel for the Pomera DM250 (Japanese model)
+Label: pomera-kernel
+Origin: pomera-kernel
+Suite: stable
+MD5Sum:
+ 58b2a576d247871fc1fb7b7fecbeab96            12222 main/binary-armhf/Packages
+ b42a5dc52a735d80600ce6c1ed313a50             3391 main/binary-armhf/Packages.gz
+ f94c910b7299df9f0d3954f759ac111b             3268 main/binary-armhf/Packages.xz
+SHA1:
+ 247c8f2270b7e47c496a37c1dc640c698dc3f75a            12222 main/binary-armhf/Packages
+ 682208d0a71d861d968957ec7d60b29fda7337ff             3391 main/binary-armhf/Packages.gz
+ 07dd6be2bd03e966c355d29abe2397d2be4b55a2             3268 main/binary-armhf/Packages.xz
+SHA256:
+ 18182a9bf90dec90cbcbde7579b4a3ca115fdb44fe07da2d5227d96d0c22d740            12222 main/binary-armhf/Packages
+ 1b057c8147595096736b815c51ede1b18fc8863b5add96c013ed3156fc8a494b             3391 main/binary-armhf/Packages.gz
+ e0803916f63ebea0821e2bbff8811dde1148ea3bc1b5fdd1e3cf2ac4501cda13             3268 main/binary-armhf/Packages.xz
+SHA512:
+ ea562e724a436f8873e58c9fff27901c7fda85980840328fc4b63df973e59318490e338228f23611507f22d8fb9a5ef5999804b963a3b23ec253453a02995a45            12222 main/binary-armhf/Packages
+ 7285d44f11ebbfc820d3280387a0f722dc3a213d79769a5f1d081f33f1da5a17b83ba2adb706027353cc8e4d7d43bf61ba2a9595cff3a9a0cdbda84d316c0937             3391 main/binary-armhf/Packages.gz
+ b0711de43960dd80199c1a163bf05b585e0337c4273f648a94d5c50dc5571285033622896254c37217f6b4e222b7dbec11f0e7fdf84711e53da47399b4a8399e             3268 main/binary-armhf/Packages.xz
