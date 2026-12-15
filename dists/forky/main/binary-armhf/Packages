@@ -1,0 +1,185 @@
+Package: emacs-mozc-bin
+Architecture: armhf
+Version: 3.35.6354-0pomera1
+Priority: optional
+Section: utils
+Source: mozc
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 1494
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 13), mozc-server (= 3.35.6354-0pomera1)
+Filename: pool/forky/e/emacs-mozc-bin/emacs-mozc-bin_3.35.6354-0pomera1_armhf.deb
+Size: 681408
+MD5sum: 40828eca6dc08aa82614b63bbb3b0b9f
+SHA1: 30636f4ad47a49d91d1d2fa611e246ff6b34b3e3
+SHA256: a8dae67580c401e9f06e023877fb93bb2532696cad949758d7707f18825877c6
+SHA512: 28139f23fe3f0aa45afbaff99d7b08319aa76bbd363736be052b208a8b2d6c03095c9447c075e5abcc2e13ae9712117ef58c20b77d576e1f22757f331dd6890d
+Homepage: https://github.com/google/mozc
+Description: Helper module for emacs-mozc
+ Mozc is a Japanese Input Method Editor (IME) designed for multi-platform
+ such as Chromium OS, Windows, Mac and Linux.
+ .
+ This package provides the helper module to the GNU Emacs.
+ .
+ This open-source project originates from Google Japanese Input.
+ .
+ ポメラ DM250 向けに、上流の Mozc を armhf 用に独自にビルドしたパッケージです
+ （Debian の公式パッケージではありません）。Cortex-A7 など、VFPv4 と NEON を
+ 持つ CPU が必要です。
+
+Package: ibus-mozc
+Architecture: armhf
+Version: 3.35.6354-0pomera1
+Priority: optional
+Section: utils
+Source: mozc
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 1626
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.5), libglib2.0-0t64 (>= 2.32.0), libibus-1.0-5 (>= 1.5.4), libstdc++6 (>= 13), ibus (>= 1.5.4), mozc-data, mozc-server (= 3.35.6354-0pomera1)
+Recommends: mozc-utils-gui (= 3.35.6354-0pomera1)
+Suggests: mozc-renderer (= 3.35.6354-0pomera1)
+Filename: pool/forky/i/ibus-mozc/ibus-mozc_3.35.6354-0pomera1_armhf.deb
+Size: 716516
+MD5sum: e856c6ee57b0729f4883c402bdac5540
+SHA1: b2594f18b7afc00ad213b6dbae3f0ce86e586eb2
+SHA256: b02bbf921135d91218c0b2ca58573afe21a0b8ad606b9b562d8c771244e4c0cd
+SHA512: 37b14670fb9c57637e5ca081e644411e4e01b07818578814634c0f0db77f2f5c439166782e65190b26149f6059d23838afa59b639b8084fa8080a0167fbaca0b
+Homepage: https://github.com/google/mozc
+Description: Mozc engine for IBus - Client of the Mozc input method
+ IBus is an Intelligent Input Bus. It is a new input framework for Linux OS.
+ It provides full featured and user friendly input method user interface.
+ It also may help developers to develop input method easily.
+ .
+ Mozc is a Japanese Input Method Editor (IME) designed for multi-platform
+ such as Chromium OS, Windows, Mac and Linux.
+ .
+ ibus-mozc provides client part of the Mozc input method.
+ .
+ This open-source project originates from Google Japanese Input.
+ .
+ ポメラ DM250 向けに、上流の Mozc を armhf 用に独自にビルドしたパッケージです
+ （Debian の公式パッケージではありません）。Cortex-A7 など、VFPv4 と NEON を
+ 持つ CPU が必要です。
+
+Package: mozc-renderer
+Architecture: armhf
+Version: 3.35.6354-0pomera1
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Source: mozc
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 1431
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.5), libqt6core6t64 (>= 6.9.1), libqt6gui6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 13)
+Breaks: mozc-server (<< 3.33.6133+ds1-0.1)
+Replaces: mozc-server (<< 3.33.6133+ds1-0.1)
+Filename: pool/forky/m/mozc-renderer/mozc-renderer_3.35.6354-0pomera1_armhf.deb
+Size: 667432
+MD5sum: f0cba46427087378a7ee62583ed779eb
+SHA1: d105757a6802e85b2db2bb898546e43831fedb1b
+SHA256: 4bce4ed71bf5c703184560da88b7944b84cb39a294b19c5c15268bee871066ae
+SHA512: 500ae1f2c805c910096d5284d172e5f8b99d78d02c8effea78baf1a31cc0f920d3bab55e7a8a663c279365a5204e4ad3d49c6f09b1073733b74a7881e00cda92
+Homepage: https://github.com/google/mozc
+Description: Renderer of the Mozc input method
+ Mozc is a Japanese Input Method Editor (IME) designed for multi-platform
+ such as Chromium OS, Windows, Mac and Linux.
+ .
+ mozc-renderer provides GUI utilities of the Mozc input method.
+ .
+ This open-source project originates from Google Japanese Input.
+ .
+ ポメラ DM250 向けに、上流の Mozc を armhf 用に独自にビルドしたパッケージです
+ （Debian の公式パッケージではありません）。Cortex-A7 など、VFPv4 と NEON を
+ 持つ CPU が必要です。
+
+Package: mozc-server
+Architecture: armhf
+Version: 3.35.6354-0pomera1
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Source: mozc
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 21337
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 13)
+Filename: pool/forky/m/mozc-server/mozc-server_3.35.6354-0pomera1_armhf.deb
+Size: 13039152
+MD5sum: e8ca0ba8eb5c0a64383e14ebba938d91
+SHA1: 486fb6d187ab19c96c559555c7f6c3eabc1388e9
+SHA256: c7c16325d5e7f875dc8f54a01afdee83f7353fb3bfbb3766e7c6af131bd92244
+SHA512: 194bc571c1a0d69de81e54b840505b5f1ea91be5849aba9d10a5ca379f676e9dd09b0a540d8112c85ee478c37d684ed3f9afc872db296b9a9495fc77d9b7901b
+Homepage: https://github.com/google/mozc
+Description: Server of the Mozc input method
+ Mozc is a Japanese Input Method Editor (IME) designed for multi-platform
+ such as Chromium OS, Windows, Mac and Linux.
+ .
+ mozc-server provides headless utilities of the Mozc input method.
+ .
+ This open-source project originates from Google Japanese Input.
+ .
+ ポメラ DM250 向けに、上流の Mozc を armhf 用に独自にビルドしたパッケージです
+ （Debian の公式パッケージではありません）。Cortex-A7 など、VFPv4 と NEON を
+ 持つ CPU が必要です。
+
+Package: mozc-utils-gui
+Architecture: armhf
+Version: 3.35.6354-0pomera1
+Priority: optional
+Section: utils
+Source: mozc
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 2042
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.5), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 13), mozc-data
+Recommends: mozc-server (= 3.35.6354-0pomera1)
+Suggests: ibus-qt5
+Filename: pool/forky/m/mozc-utils-gui/mozc-utils-gui_3.35.6354-0pomera1_armhf.deb
+Size: 882340
+MD5sum: f9914bbde5a0e380e46d7ef88bf48d6f
+SHA1: 6f8792ba00ba233982c254c2eb5372148863f8a2
+SHA256: 4dca73bef5edda991c8c57caf103b6b30b59e985c410036a719d9a4671c74f99
+SHA512: 35a7d10d6b9e3c83b47f57dd3f52c4e56ffcd3ee3c73ba89332525a97b95065b2f7b49b917067a338e6f78c9c3a81f9e1b5f0cb027cd91edb7850212fefc1ed3
+Homepage: https://github.com/google/mozc
+Description: GUI utilities of the Mozc input method
+ Mozc is a Japanese Input Method Editor (IME) designed for multi-platform
+ such as Chromium OS, Windows, Mac and Linux.
+ .
+ mozc-server provides GUI uitilities of the Mozc input method.
+ This uses GUI and can set ibus-mozc and the user's dictionary.
+ .
+ This open-source project originates from Google Japanese Input.
+ .
+ ポメラ DM250 向けに、上流の Mozc を armhf 用に独自にビルドしたパッケージです
+ （Debian の公式パッケージではありません）。Cortex-A7 など、VFPv4 と NEON を
+ 持つ CPU が必要です。
+
+Package: uim-mozc
+Architecture: armhf
+Version: 1:2.0.0-3pomera1
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Source: uim
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 401
+Depends: emacs-mozc-bin, mozc-data, mozc-server, uim (>= 1:2.0.0-3), uim-data (>= 1:2.0.0-3), libc6 (>= 2.38), libgcc-s1 (>= 3.5), libprotobuf32t64 (>= 3.21.12), libstdc++6 (>= 13.1)
+Filename: pool/forky/u/uim-mozc/uim-mozc_2.0.0-3pomera1_armhf.deb
+Size: 112252
+MD5sum: b90b0265cf831f2eca0e1d169e8c8cac
+SHA1: 971ab24b0adbaf55014dc8f716540c76ab8ca2b1
+SHA256: 2772d3e5433b1a02a959e73f70709f2eb29d3100f0931711912693042560be29
+SHA512: 673f41e1a715c891c8f0587117ac7244d9f417a9cbf4cb8930ccb63620556176d9dfc10845fb282421f0ee01485fb2ba026d1e4ad0495925ac9f739724ce4c06
+Homepage: https://github.com/uim/uim/wiki
+Description: Universal Input Method - Mozc support package
+ Uim is an input method module library which supports various scripts and can
+ act as a front end for a range of input methods, including Anthy, Canna,
+ or SKK (for Japanese), Pinyin (for Chinese), Byeoru (for Korean), and
+ M17n (for many other languages). Most of its functions are implemented in
+ Scheme, so it's very simple and flexible.
+ .
+ This package contains a helper program for uim to support the use of the
+ Japanese input method Mozc.
+ .
+ ポメラ DM250 向けに、Debian の uim 1:2.0.0-3 のソースから armhf 用に独自に
+ ビルドしたパッケージです（Debian の公式パッケージではありません）。
+ mozc-server と emacs-mozc-bin は、独自にビルドした 3.35.6354-0pomera1 を使います。
+Commands: uim-mozc-helper
+
