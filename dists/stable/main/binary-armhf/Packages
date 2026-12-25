@@ -1,0 +1,352 @@
+Package: pomera-image-fixes
+Architecture: all
+Version: 2026.12.12
+Priority: optional
+Section: misc
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Depends: ibus-gtk3, im-config, linux-sysctl-defaults, usbmuxd, kbd, dconf-cli, python3
+Filename: pool/main/p/pomera-image-fixes/pomera-image-fixes_2026.12.12_all.deb
+Size: 8156
+MD5sum: a6b50792edd99b0d661721f2065b49fb
+SHA1: 55e76d86a6b6228da33053408345c7e55f3c9d92
+SHA256: 01bf79e71695c235b83ae52e89fa09fd5881e77606903efcbccaf0f475afa459
+SHA512: 3b6aad59294913a419487093c50f6e40a0bb2ab9c11f2e47095b6b892ccd20938dbc4409178edf1420472dd092d37c250cca19c7db4ece92f91d8ca578e27fe0
+Homepage: https://github.com/yasoteien/pomera-kernel
+Description: Fixes for the Pomera DM250 SD image (input, power, network)
+ Fixes found on the real device for the Pomera DM250 Debian 13 SD image
+ (v2026.11.23 and later):
+  - X: start ibus with the GTK module (Japanese input with Mozc), keep the
+    jp106 layout when switching to Mozc.
+  - Console: the Hankaku/Zenkaku key toggles Japanese input in fbterm
+    (same as Ctrl+Space).
+  - upower starts (the kernel has no user namespaces).
+  - ping works for normal users; iPhone USB tethering (usbmuxd).
+ Ctrl+Space is added to your own Mozc keymap once at your next login, only
+ if you still use the default (MS-IME) keymap.
+
+Package: pomera-kernel-7.3.10-wk20261222
+Architecture: armhf
+Version: 7.3.10-wk20261222
+Priority: optional
+Section: kernel
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 55496
+Depends: pomera-kernel-tools (>= 0.10), kmod
+Filename: pool/main/p/pomera-kernel-7.3.10-wk20261222/pomera-kernel-7.3.10-wk20261222_7.3.10-wk20261222_armhf.deb
+Size: 18100084
+MD5sum: 2017a7c2fc7c2f8965ffd410701db4ba
+SHA1: 594b48b2bc96fb5f6086e6fc656fc65749324d2d
+SHA256: ae2725e04330b8abb9257aede4890e166b2de6264b9b230f125b05b81e621320
+SHA512: 18b6eac45f9e6eb4c5a9fce3f9817b110e6f7a1b504e1b80eb4535656259df3f3bfa1d7c5b7e600d82a2b8a84b4c205cc503611536ee257938cd0ecc2117457d
+Homepage: https://github.com/yasoteien
+Description: Linux 7.3.10-wk20261222 for the King Jim Pomera DM250
+ Linux 7.3 with the DM250 patches (PL330, RK3128 LVDS, TC3589x
+ keypad, USB charger detection, RK818 charger and fuel gauge, hibernation
+ fixes). Ships the modules, the kernel in Rockchip KRNL format and the
+ matching device tree in RSCE format. Nothing is written to the SD card at
+ install time: the kernel is tried once on the next boot and confirmed by
+ pomera-kernel-tools.
+ .
+ Unofficial test release with no warranty; use at your own risk and copy
+ the SD card first. It has nothing to do with King Jim or the distributor
+ of the Debian image for the DM250. To go back: pomera-kernel rollback.
+
+Package: pomera-kernel-7.3.11-wk20261223
+Architecture: armhf
+Version: 7.3.11-wk20261223+1
+Priority: optional
+Section: kernel
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 55500
+Depends: pomera-kernel-tools (>= 0.10), kmod
+Filename: pool/main/p/pomera-kernel-7.3.11-wk20261223/pomera-kernel-7.3.11-wk20261223_7.3.11-wk20261223+1_armhf.deb
+Size: 18093636
+MD5sum: 464d45261a9565b49c1613bb1368d167
+SHA1: ead79f8661ef15adbc2142b8e4476488eb364bf6
+SHA256: 792d450d02207c86e8d87a500b2f71a5006e5b45cd976072c3fb6ae57b40d321
+SHA512: 07aa30af0bb15faeb97111c404b65d821218487d37a67814ce020227dca36acdc17e6365d3d132a40740185cdafd391c54a23d21315fda93fdcff2787f236984
+Homepage: https://github.com/yasoteien
+Description: Linux 7.3.11-wk20261223 for the King Jim Pomera DM250
+ Linux 7.3 with the DM250 patches (PL330, RK3128 LVDS, TC3589x
+ keypad, USB charger detection, RK818 charger and fuel gauge, hibernation
+ fixes). Ships the modules, the kernel in Rockchip KRNL format and the
+ matching device tree in RSCE format. Nothing is written to the SD card at
+ install time: the kernel is tried once on the next boot and confirmed by
+ pomera-kernel-tools.
+ .
+ Unofficial test release with no warranty; use at your own risk and copy
+ the SD card first. It has nothing to do with King Jim or the distributor
+ of the Debian image for the DM250. To go back: pomera-kernel rollback.
+
+Package: pomera-kernel-7.3.11-wk20261223
+Architecture: armhf
+Version: 7.3.11-wk20261223
+Priority: optional
+Section: kernel
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 55500
+Depends: pomera-kernel-tools (>= 0.10), kmod
+Filename: pool/main/p/pomera-kernel-7.3.11-wk20261223/pomera-kernel-7.3.11-wk20261223_7.3.11-wk20261223_armhf.deb
+Size: 18092164
+MD5sum: bc451d6f199f9cd9f12f64bd3676f602
+SHA1: 9222cee38c71c7efb495d6e9fb07c31632019f64
+SHA256: 96adedaaf41081863dfef1a5d5dc44193f83f84cc59bf5c180ecaeac4dda21fa
+SHA512: 7f0fdf9eb7c8feca7fe0c7feff9fe8cae1689e2489eea50c8930b49a127186a2eb396027544f87e51dff43d75f1bda15ce3372d040fc246988203a26ac489711
+Homepage: https://github.com/yasoteien
+Description: Linux 7.3.11-wk20261223 for the King Jim Pomera DM250
+ Linux 7.3 with the DM250 patches (PL330, RK3128 LVDS, TC3589x
+ keypad, USB charger detection, RK818 charger and fuel gauge, hibernation
+ fixes). Ships the modules, the kernel in Rockchip KRNL format and the
+ matching device tree in RSCE format. Nothing is written to the SD card at
+ install time: the kernel is tried once on the next boot and confirmed by
+ pomera-kernel-tools.
+ .
+ Unofficial test release with no warranty; use at your own risk and copy
+ the SD card first. It has nothing to do with King Jim or the distributor
+ of the Debian image for the DM250. To go back: pomera-kernel rollback.
+
+Package: pomera-kernel-tools
+Architecture: all
+Version: 0.13
+Priority: optional
+Section: kernel
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 144
+Depends: kexec-tools, python3, systemd, kmod
+Filename: pool/main/p/pomera-kernel-tools/pomera-kernel-tools_0.13_all.deb
+Size: 20616
+MD5sum: 28475d6a20d8759079ed96d73a48ad1c
+SHA1: bfef4cd9e9e30e167e6fa6713b6428ec2c297df6
+SHA256: a1c1d086e2cdd09e4e65330000e715215961a49d8cf9ab46fa73a94fc4da4f74
+SHA512: abb1dfb1130648cbff53d86d5de8f40f709590699646a9d294ddb6820e0db627d52fd183b07b122e115a1f4f684b95c09639cf5c17c861f3b1b652c4ddbc41af
+Homepage: https://github.com/yasoteien
+Description: Pomera DM250 kernel trial-boot tools
+ Boots a newly installed kernel once with kexec and a hardware watchdog.
+ If the trial boot reaches a healthy state, the kernel (KRNL), the device
+ tree (RSCE) and the U-Boot of that version are written to the SD card as a
+ set: KRNL and RSCE go to the unused one of two slots (A/B), a small table
+ tells U-Boot which slot to boot, so a power cut while writing leaves either
+ the previous or the new set. Otherwise the watchdog resets the board and the
+ previous set boots again.
+ Also unloads the Wi-Fi and Bluetooth modules around hibernation, and keeps
+ USB hubs from autosuspending (the DM250's USB controller misses the remote
+ wakeup of a suspended hub, so devices plugged in later were not detected).
+ .
+ Unofficial test release with no warranty; use at your own risk and copy
+ the SD card first. It has nothing to do with King Jim or the distributor
+ of the Debian image for the DM250. To go back: pomera-kernel rollback.
+
+Package: pomera-kernel
+Architecture: all
+Version: 2026.12.22
+Priority: optional
+Section: kernel
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 28
+Depends: pomera-kernel-7.3.10-wk20261222 (>= 7.3.10-wk20261222)
+Filename: pool/main/p/pomera-kernel/pomera-kernel_2026.12.22_all.deb
+Size: 2020
+MD5sum: f830152e7193906b1850112eae804fb1
+SHA1: 72f61ca6e85377be693311f4440c47e8947f91a0
+SHA256: 23c9766c69210a968c438acafdd45c2d7c2cda928ea173358853178f8c49abe8
+SHA512: 9ead0efe056f4d653fa9aa65a280ac4d18ba3fb40298213ec9ccff6741bbd4d329d6f05179fe29d33f6100b7d9682a6850bdf3be687275f8bb4bff8bd441aff8
+Homepage: https://github.com/yasoteien
+Description: Latest Linux kernel for the King Jim Pomera DM250 (metapackage)
+ Depends on the newest pomera-kernel-<version> package so that
+ "apt upgrade" brings in new kernels.
+ .
+ Unofficial test release with no warranty; use at your own risk and copy
+ the SD card first. It has nothing to do with King Jim or the distributor
+ of the Debian image for the DM250. To go back: pomera-kernel rollback.
+
+Package: pomera-kernel
+Architecture: all
+Version: 2026.12.23
+Priority: optional
+Section: kernel
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 28
+Depends: pomera-kernel-7.3.11-wk20261223 (>= 7.3.11-wk20261223)
+Filename: pool/main/p/pomera-kernel/pomera-kernel_2026.12.23_all.deb
+Size: 2020
+MD5sum: 13a73f04ca1798cba09fae674d0c4062
+SHA1: 2c3679f8d155d7cce4c88c61124a8a3281c4da3d
+SHA256: 9cc78723ac263986afe83292bcdc76a3bd0773f6a5894b07019030bab2bb8e54
+SHA512: e5a54a7b1447fab4af76bf3180c51a0f9453e46ac7449ee4508b20b0f891817dd780320912fecc630b760bb39ede67de64909a2c972a4111e43c50ba1d3f0017
+Homepage: https://github.com/yasoteien
+Description: Latest Linux kernel for the King Jim Pomera DM250 (metapackage)
+ Depends on the newest pomera-kernel-<version> package so that
+ "apt upgrade" brings in new kernels.
+ .
+ Unofficial test release with no warranty; use at your own risk and copy
+ the SD card first. It has nothing to do with King Jim or the distributor
+ of the Debian image for the DM250. To go back: pomera-kernel rollback.
+
+Package: pomera-kernel
+Architecture: all
+Version: 2026.12.25
+Priority: optional
+Section: kernel
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 28
+Depends: pomera-kernel-7.3.11-wk20261223 (>= 7.3.11-wk20261223+1)
+Filename: pool/main/p/pomera-kernel/pomera-kernel_2026.12.25_all.deb
+Size: 2028
+MD5sum: 8007117d12da2c64c6ed60945dac114c
+SHA1: 2d87c53abc684d5729e81313486b00a0ad80b25d
+SHA256: 85ddac2771ffef8b4464dafebb9b203189d75adaf06b560bbb65fb39b00fd4c6
+SHA512: 8588bf2941b830350c30862a4c88de49562f72be7d0742ad2b1c97af71436e1e2d81ccc9b9d76ee44f59f0ac50716ebc15e3fddef07d391a1f3ed60ec47f35a9
+Homepage: https://github.com/yasoteien
+Description: Latest Linux kernel for the King Jim Pomera DM250 (metapackage)
+ Depends on the newest pomera-kernel-<version> package so that
+ "apt upgrade" brings in new kernels.
+ .
+ Unofficial test release with no warranty; use at your own risk and copy
+ the SD card first. It has nothing to do with King Jim or the distributor
+ of the Debian image for the DM250. To go back: pomera-kernel rollback.
+
+Package: pomera-rtpmidi
+Architecture: armhf
+Version: 1.0.0
+Priority: optional
+Section: sound
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 676
+Depends: libc6 (>= 2.39), network-manager, systemd
+Recommends: polkitd
+Filename: pool/main/p/pomera-rtpmidi/pomera-rtpmidi_1.0.0_armhf.deb
+Size: 247388
+MD5sum: 708d8b8fea953acac7cd5fc760d46549
+SHA1: d6a72d24b96d7087aea7a1d98a8312a951fb1be3
+SHA256: a80722bda2fd4ba9dfddc94a24861b70e7f45641ac0b63068a51a8fdd2b7fb83
+SHA512: 564502c89dbacb3cdfa92ec875963c56837954934a4a16baf3713cac1ba8ec06b4618d89b96da35c3466f419cce1a1e43ff76348317e9320f47eb12219f13b42
+Homepage: https://github.com/yasoteien/pomera-rtpmidi
+Description: RTP-MIDI receiver for the Pomera DM250
+ Plays MIDI that arrives over the network (RTP-MIDI, also called network
+ MIDI) on the USB MIDI outputs of the Pomera. It is off after installation
+ and opens no port until "pomera-rtpmidi on" is run. It then works only on
+ the network where it was turned on.
+
+Package: pomera-stock
+Architecture: armhf
+Version: 1.0.1
+Priority: optional
+Section: editors
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Depends: libc6, python3, util-linux, mount
+Filename: pool/main/p/pomera-stock/pomera-stock_1.0.1_armhf.deb
+Size: 36352
+MD5sum: 538bbc50ee1aaf05ea92c2f3ada6b56c
+SHA1: 8982ea301e33d0a181e1f6a3e0115787dd9994ca
+SHA256: 9e45e6f245f65d94bd0349e3512c290948879a5789d0a17cb312ac7373d79211
+SHA512: 8039ce0f92fe5cbd21396d479299d36b0881fd6418ca9c39dc48f3535541309e288d7073c076cf65f855e5c4c24b7fe19b41664714d2f48393c1aa755a7e6e14
+Homepage: https://github.com/yasoteien/pomera-stock
+Description: ポメラ DM250 の純正エディタを Debian のコンソールで開く
+ 本体の内蔵メモリにある純正エディタと ATOK を取り出し、pomera コマンドで開けるようにします。
+ 純正のファイルは含みません。最初に 1 回だけ sudo pomera-stock-setup を実行してください。
+
+Package: pomera-stock
+Architecture: armhf
+Version: 1.0.2
+Priority: optional
+Section: editors
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Depends: libc6, python3, util-linux, mount
+Filename: pool/main/p/pomera-stock/pomera-stock_1.0.2_armhf.deb
+Size: 37744
+MD5sum: 6dffb1f7d9db441dc1e98f9553faa82d
+SHA1: 9d9cecb8662bc0350cb15f37d17c778377e10977
+SHA256: 7a6ca71fb30e482662d7e18f6584f2c5c459cffd3529719cdf0aec876aec103b
+SHA512: 982ce654a2298dc2b3d13fb708c16e1d06c09d485c16cbcbefd4cda5280793204d8acdd0301d014d1c8cd2c2bb0c3146feac6f9aa38712f4e0f142d2c9534c6c
+Homepage: https://github.com/yasoteien/pomera-stock
+Description: ポメラ DM250 の純正エディタを Debian のコンソールで開く
+ 本体の内蔵メモリにある純正エディタと ATOK を取り出し、pomera コマンドで開けるようにします。
+ 純正のファイルは含みません。最初に 1 回だけ sudo pomera-stock-setup を実行してください。
+
+Package: pomera-stock
+Architecture: armhf
+Version: 1.0.3
+Priority: optional
+Section: editors
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Depends: libc6, python3, util-linux, mount
+Filename: pool/main/p/pomera-stock/pomera-stock_1.0.3_armhf.deb
+Size: 38672
+MD5sum: 5c3c155e38066984994a0a1409fc72ee
+SHA1: 5c4f9d5a90e1276c97186be8b8bea2f730c5a3c4
+SHA256: 7b8e548edc0e118ce842eaea66600c0fa915288781f131fe8d6cda8fa63467fa
+SHA512: 42862c1e3dbe8e510ddd3ab3d55c120984b0292c25033c19338e57a12522dee4750df8fd5a1952ef14986598b68f0bad5737082bdcc240cb3aaeacb05276180e
+Homepage: https://github.com/yasoteien/pomera-stock
+Description: ポメラ DM250 の純正エディタを Debian のコンソールで開く
+ 本体の内蔵メモリにある純正エディタと ATOK を取り出し、pomera コマンドで開けるようにします。
+ 純正のファイルは含みません。最初に 1 回だけ sudo pomera-stock-setup を実行してください。
+
+Package: px68k-pomera
+Architecture: armhf
+Version: 2026.12.13.1
+Priority: optional
+Section: otherosfs
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 3220
+Depends: libc6 (>= 2.38), libstdc++6, libgcc-s1, libsdl2-2.0-0, libasound2t64, libdrm2, alsa-utils, python3, lhasa, curl
+Filename: pool/main/p/px68k-pomera/px68k-pomera_2026.12.13.1_armhf.deb
+Size: 860764
+MD5sum: a2b943b05388b5eb74720b0484090344
+SHA1: ed5eaef7abce3b91110b430a4752cb1ff02b18d9
+SHA256: a5b8548cfd5327833882655c570972931f2eee800cf2aca17ede9319f3c5189f
+SHA512: 7ed7eea842c317182c200b4d7e679170cfaa1efdbe66c81d9ce189370710b6f26db5b9d8bad92e9a9e6aadcea478a87ebc3bbdaf5894ca7bbb5be8b5d7acd0ec
+Homepage: https://github.com/yasoteien/px68k-pomera
+Description: X68000 emulator for Pomera DM250 (px68k-libretro based)
+ A build of px68k-libretro tuned for the Pomera DM250 (Rockchip RK3128),
+ with its own frontend that matches the LCD refresh rate to the X68000
+ screen, outputs sound to ALSA and MIDI to ALSA rawmidi.
+ Includes the IPL-ROM, CGROM and Human68k 3.02 released free of charge
+ by Sharp and others. Games are not included; x68-get downloads them
+ from their distribution sites.
+
+Package: px68k-pomera
+Architecture: armhf
+Version: 2026.12.13
+Priority: optional
+Section: otherosfs
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 3176
+Depends: libc6 (>= 2.38), libstdc++6, libgcc-s1, libsdl2-2.0-0, libasound2t64, libdrm2, alsa-utils, python3, lhasa, curl
+Filename: pool/main/p/px68k-pomera/px68k-pomera_2026.12.13_armhf.deb
+Size: 848216
+MD5sum: 6192011ab4f4cda815ff02e28252e7c7
+SHA1: 62c9cc158e3ab3be3278abb25e08ea5231d0b79a
+SHA256: 7085ef0123e85e73701766545d271ce5bc5b2aa26f9e4331dd3adbc43bf08782
+SHA512: 0fa8812b2daf063b185be6b25e0cb4dee6ef1fa2e75f248f9ff7e1870111a7cded869454bfcc12233c8ddf0533c7ded1aac366788f985e6e4e4adbd5b1cd7b8d
+Homepage: https://github.com/yasoteien/px68k-pomera
+Description: X68000 emulator for Pomera DM250 (px68k-libretro based)
+ A build of px68k-libretro tuned for the Pomera DM250 (Rockchip RK3128),
+ with its own frontend that matches the LCD refresh rate to the X68000
+ screen, outputs sound to ALSA and MIDI to ALSA rawmidi.
+ Includes the IPL-ROM, CGROM and Human68k 3.02 released free of charge
+ by Sharp and others. Games are not included; x68-get downloads them
+ from their distribution sites.
+
+Package: px68k-pomera
+Architecture: armhf
+Version: 2026.12.21
+Priority: optional
+Section: otherosfs
+Maintainer: yasoteien <263659156+yasoteien@users.noreply.github.com>
+Installed-Size: 3220
+Depends: libc6 (>= 2.38), libstdc++6, libgcc-s1, libsdl2-2.0-0, libasound2t64, libdrm2, alsa-utils, python3, lhasa, curl
+Filename: pool/main/p/px68k-pomera/px68k-pomera_2026.12.21_armhf.deb
+Size: 861636
+MD5sum: d6151b571e9ae5c4e7e661956ad3eddf
+SHA1: 5af2246c1e72b65be5ac7a9e8da2326884925650
+SHA256: e007b4bcb34a44757d8a7cb13ffde579f1a6fab662a0c25fad8f6e25a37681c5
+SHA512: 0bd8629bd2295870ba4e45a293e337bbd64b5b81e1d6ec4dabb88c4f6b1d6ef78d555a9613d82d277568fcd11e84c9a213621d281d9e301d91338f13257d315b
+Homepage: https://github.com/yasoteien/px68k-pomera
+Description: X68000 emulator for Pomera DM250 (px68k-libretro based)
+ A build of px68k-libretro tuned for the Pomera DM250 (Rockchip RK3128),
+ with its own frontend that matches the LCD refresh rate to the X68000
+ screen, outputs sound to ALSA and MIDI to ALSA rawmidi.
+ Includes the IPL-ROM, CGROM and Human68k 3.02 released free of charge
+ by Sharp and others. Games are not included; x68-get downloads them
+ from their distribution sites.
+

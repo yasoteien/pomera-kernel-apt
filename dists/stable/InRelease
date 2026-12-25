@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: armhf
+Codename: stable
+Components: main
+Date: Fri, 25 Dec 2026 16:33:36 +0000
+Description: Linux kernel for the Pomera DM250 (Japanese model)
+Label: pomera-kernel
+Origin: pomera-kernel
+Suite: stable
+MD5Sum:
+ 16b7215fa0d240732c1dc88b3fd0cb19            17823 main/binary-armhf/Packages
+ 97692cbe1d0b64da2b790de50de855ba             5472 main/binary-armhf/Packages.gz
+ b25272efe31983d11337b024d7aa03c0             5036 main/binary-armhf/Packages.xz
+SHA1:
+ 9ad1ec524470c6bce5ca0c678103f90dd842840a            17823 main/binary-armhf/Packages
+ cdf39c2aab5f25b8c9610d6d4fbbdb3efed38571             5472 main/binary-armhf/Packages.gz
+ ee6261abf3215cf60122adde203ad25dfc0c7c87             5036 main/binary-armhf/Packages.xz
+SHA256:
+ 186093b52abf45d6fc1df654691bc02f754bded7336dc482d4f3c08616a3a544            17823 main/binary-armhf/Packages
+ c25aac5965907362b49e94fbe124783ded1747da187b38b7b4cd239741040333             5472 main/binary-armhf/Packages.gz
+ 7e00bc348c45c9d9be4cca29595b66292b6e445a19102a46c4c92727075835c7             5036 main/binary-armhf/Packages.xz
+SHA512:
+ 5115dbfc8a641e7997c5f69bea09527e4757f9fb5ec517ccd5327ead891fd5ea5758147deb77c5fb7342854af77f384b7935af972b5be911632da96cd851e765            17823 main/binary-armhf/Packages
+ ccd54f942828c095ac579ee8ab5f842380b04d77f99b23b8fecfcf37648fd5873678860ce3987be7f4ae09b590d60cd8755726ce177353265a79df2c53cd6743             5472 main/binary-armhf/Packages.gz
+ f1fb78632feb0a5b880ff35a55067bdd818c8db511f3170a20d193f76756c5da1f806a708d9fe4eecf6345bc2c1a0badbee9350a7ff62d998bb565448ab87ba4             5036 main/binary-armhf/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTpswf69DWSOiLipxCRELMRbspUZwUCay6a4AAKCRCRELMRbspU
+Z0J+AP0f6KcsNFD6nlNJzIuTqAZvLNnp5ioP8ZJAqURDy4c/pAEA9DwDGVNcxeyX
+0SN60dIAAaF4BFqGOrND7/Q2aP4BEAM=
+=y/N0
+-----END PGP SIGNATURE-----

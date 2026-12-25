@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: armhf
+Codename: forky
+Components: main
+Date: Fri, 25 Dec 2026 16:34:08 +0000
+Description: Mozc and other packages for Debian 14 (forky) on the Pomera DM250 (Japanese model)
+Label: pomera-kernel
+Origin: pomera-kernel
+Suite: forky
+MD5Sum:
+ 799fcad9d53d9418b714668c4c63f24e            11706 main/binary-armhf/Packages
+ 69ff83fb7d9d49548e0f4ebe2a89f2bd             3708 main/binary-armhf/Packages.gz
+ 2ce384bc14a5ef2dc3908f4936ab0971             3436 main/binary-armhf/Packages.xz
+SHA1:
+ e6bb0af9978c80281c170ff68cbc95dace5c833c            11706 main/binary-armhf/Packages
+ 64238066d37d1418555da04b770617b7d98b0bcd             3708 main/binary-armhf/Packages.gz
+ 2ce2bafce3904e35ffc2193dc8b3d91f1a1cd594             3436 main/binary-armhf/Packages.xz
+SHA256:
+ 7a26cdae2b5690ec05f2474b387b362eb6f45bea8bf9cde9b0d9a0a5e619eea6            11706 main/binary-armhf/Packages
+ 8462a491ce6aa2d9bc34d44901e50da98e8f09884eec3ab287c54e46f15ff14f             3708 main/binary-armhf/Packages.gz
+ f334ed2e533fddf081ead16c297ebc3879f7294770e97fd45f0dea89a92c0aac             3436 main/binary-armhf/Packages.xz
+SHA512:
+ 9b166cf6a6ee7344e8b07bc140e06673c6ee54794219d4b20e6096f805c0bbf340200b8a95f6aa21f89d29e6555f8c8425c5f356d5756f9f7be02c5192aa4b75            11706 main/binary-armhf/Packages
+ f665820d02a85f03eacd1b44960aac54a0a4f2dc213b48ab71c97b03f8e27c246cf02e134c07b58d8f5dafcdc7a9a811ea824fb15e151c2bf4b380995e032eb2             3708 main/binary-armhf/Packages.gz
+ 1350962f9defc2231d1ec303ea4894749757d4127620870fdab1be28dc6385bb4c1974dac06756fc804ed8fd274983ce189a9ef88687cdf493198ce4abf866ee             3436 main/binary-armhf/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTpswf69DWSOiLipxCRELMRbspUZwUCay6bAAAKCRCRELMRbspU
+Z05CAQCaqNXiMidAgLW3uFz5xgTYpioCKRqoRdWxd5XBKiTx0AEAi1scARl/KuWx
+E2HZD6QoPn9sEC+beuWXF7Qh5Rrf4QY=
+=sOW2
+-----END PGP SIGNATURE-----
