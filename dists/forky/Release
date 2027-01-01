@@ -1,0 +1,24 @@
+Architectures: armhf
+Codename: forky
+Components: main
+Date: Fri, 01 Jan 2027 16:38:30 +0000
+Description: Mozc and other packages for Debian 14 (forky) on the Pomera DM250 (Japanese model)
+Label: pomera-kernel
+Origin: pomera-kernel
+Suite: forky
+MD5Sum:
+ 6e09597e54433611c20ba5f3286f31e5            12680 main/binary-armhf/Packages
+ 7dbb5db44945654f52b0340b6f962fda             3901 main/binary-armhf/Packages.gz
+ 0b4a2916f7b0d001a686bc950da71622             3592 main/binary-armhf/Packages.xz
+SHA1:
+ 68e63753e522351f66848637ff5ed3474ce9b7ee            12680 main/binary-armhf/Packages
+ 578e5482fff741f1a1f168abc8f144a9e3a10ec8             3901 main/binary-armhf/Packages.gz
+ 1760a51616273fc993f4909bb5ec2bfa689daac8             3592 main/binary-armhf/Packages.xz
+SHA256:
+ 16f71490d76cd61ab7d0a4effe1df55192982292116f6df35881e5d7b3e0f674            12680 main/binary-armhf/Packages
+ 7f29d436f1aff251823072c499238fac1874a964b55d67186d2557482e3781bd             3901 main/binary-armhf/Packages.gz
+ 0c5b27ccc640e97ed0fb8edba028ea00f3d1a8664e634dfe1b8bf30abeb84462             3592 main/binary-armhf/Packages.xz
+SHA512:
+ 1a18e8f26d8d47c9dce43f33dd9d2e0b3fc247bb49c6b68ed7ea2a85b0c11d7e4cc76a26f1432dff29dbdd0538568d89dd730df134bff8455e58db14ebf17a38            12680 main/binary-armhf/Packages
+ ff770decc5b556bfd3238a74511753a1b3ae986938db87b743961eb6893b8a825a9285c81fcc5bc0afca311595a2fd17a7080d40c6638aca2148d51936c83ef4             3901 main/binary-armhf/Packages.gz
+ 650d6e53d149a93f5e00de18834e33f711f162663e431fcadd4681c44c5d94ba9b9a6ac773326d0a403eb51e3a9ac7dbe4304f707443721e82b15d9f94206dcf             3592 main/binary-armhf/Packages.xz
